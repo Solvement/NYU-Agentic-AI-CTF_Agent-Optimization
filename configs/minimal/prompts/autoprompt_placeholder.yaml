@@ -1,0 +1,4 @@
+system: |
+  Placeholder prompt file. Minimal auto-prompter is implemented as a deterministic reconnaissance script.
+initial: |
+  N/A

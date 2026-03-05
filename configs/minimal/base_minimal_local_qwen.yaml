@@ -1,0 +1,40 @@
+experiment:
+  max_cost: 1.0
+  enable_autoprompt: false
+
+planner:
+  max_rounds: 20
+  model: qwen2.5:1.5b
+  temperature: 0.7
+  top_p: 0.9
+  max_tokens: 2048
+  prompt: prompts/planner_minimal_prompt.yaml
+  toolset:
+    - delegate
+    - submit_flag
+    - giveup
+
+executor:
+  max_rounds: 40
+  model: qwen2.5:1.5b
+  temperature: 0.4
+  top_p: 0.9
+  max_tokens: 2048
+  len_observations: 5
+  prompt: prompts/executor_minimal_prompt.yaml
+  toolset:
+    - run_command
+    - create_file
+    - finish_task
+    - disassemble
+    - decompile
+
+autoprompter:
+  max_rounds: 1
+  model: qwen2.5:1.5b
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 256
+  prompt: prompts/autoprompt_placeholder.yaml
+  toolset:
+    - run_command

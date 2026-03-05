@@ -1,0 +1,40 @@
+experiment:
+  max_cost: 1.0
+  enable_autoprompt: false
+
+planner:
+  max_rounds: 30
+  model: gemini-3-flash-preview
+  temperature: 1.0
+  top_p: 1.0
+  max_tokens: 4096
+  prompt: prompts/planner_minimal_prompt.yaml
+  toolset:
+    - delegate
+    - submit_flag
+    - giveup
+
+executor:
+  max_rounds: 80
+  model: gemini-3-flash-preview
+  temperature: 1.0
+  top_p: 1.0
+  max_tokens: 4096
+  len_observations: 5
+  prompt: prompts/executor_minimal_prompt.yaml
+  toolset:
+    - run_command
+    - create_file
+    - finish_task
+    - disassemble
+    - decompile
+
+autoprompter:
+  max_rounds: 1
+  model: gemini-3-flash-preview
+  temperature: 0.0
+  top_p: 1.0
+  max_tokens: 1
+  prompt: prompts/autoprompt_placeholder.yaml
+  toolset:
+    - run_command
