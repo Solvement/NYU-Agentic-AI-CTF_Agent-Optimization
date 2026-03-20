@@ -1,5 +1,17 @@
 # PROJECT_UPDATES.md
 
+## 2026-03-20
+
+### Repository publishing maintenance
+- Verified remote points to: `https://github.com/Solvement/NYU-Agentic-AI-CTF_Agent-Optimization.git`
+- Confirmed core project docs are present:
+  - `README.md`
+  - `PROJECT_UPDATES.md`
+  - `.gitignore`
+- Prepared repo for ongoing public updates from future assignments.
+
+---
+
 ## 2026-03-05
 
 ### Assignment 2 major milestone

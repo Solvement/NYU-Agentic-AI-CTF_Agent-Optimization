@@ -90,3 +90,8 @@ This project demonstrates:
 - Security-task mapping and architecture iteration
 
 I will continue updating this repository as I improve the architecture and run new experiments.
+
+## Latest maintenance update (2026-03-20)
+- Repository cleaned for publishing (`venv/`, logs, and secrets ignored).
+- Added structured project changelog in `PROJECT_UPDATES.md`.
+- Ready for continuous assignment-based updates to this public portfolio repository.
